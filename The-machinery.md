@@ -10,20 +10,23 @@ Although the greater structure of Timely Manor is linear, the structure is rathe
 A murder is thematically linked to investigation, so our players will subconsciously explore the scene surrounding the crime, picking up important clues. After learning the basic investigation mechanics from this scene, the player is then led to four rooms, each with two time periods, all of which can be explored in any order. The player is given freedom to piece together the mystery at their own pace, allowing the exploration to be driven by the player, instead of the game.
 
 To ensure our players don’t lose interest in exploration, our clues are written in a way that links them to one another. Each clue the player can find will only provide a small piece of the grander narrative within Timely Manor, which slowly piece together within the player's journal. Clues often hint at the locations of other clues, which gravitates the player towards another area they have not yet explored. Our many scattered clues provide gradual feelings of reward to the player by demonstrating they are progressing the game and unlocking more story and puzzle opportunities as a reward.
-
+ 
+ 
 **Environmental Storytelling**
+ 
 Timely Manors' story is both the main motivator and reward for the player's success in the game.
  
  
 **Puzzles**
+ 
 The Puzzles in Timely Manor are the challenges the player will face throughout their game, and is a culmination of the first two pillars.
  
  
 ### Mechanics
 In order to fulfil the requirements of our three core pillars, our key mechanics involve giving the player agency to explore the world, as well as gentle guidance behind the scenes to keep the player on the right track. Timely Manor revolves around the usage of four core mechanics, two of which are actively controlled by the player, while the other two are passively evolved by the player interacting with more items and objects throughout the game. 
-
+ 
 Our active mechanics are the player's ability to time travel between two states of the manor, and the investigation mode they can use to uncover its secrets. The passive mechanics are the journal system, which makes observations about the environment and advances the main story, as well as the notes system, which makes note of every clue the player has uncovered and serves as a reliable reference for the game's puzzles. 
-
+ 
 -Time Travel (Active)
 
 -Investigation Mode (ACtive)
@@ -31,6 +34,7 @@ Our active mechanics are the player's ability to time travel between two states 
 -Journal (Passive)
 
 -Notes (Passive)
-
-
+ 
+ 
 ### Rules & Limitations 
+ 
