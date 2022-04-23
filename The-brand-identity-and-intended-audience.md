@@ -17,3 +17,13 @@ Players who enjoy playing at their own pace, interacting with everything in the 
 Ages 14+ 
 
 Despite the walking simulator genre being a niche market, the most popular games within this genre contain many overlapping elements that appear to attract players to interact with the game, these include being story rich, atmospheric, having a great soundtrack, exploration, adventure and mystery, many of which will help leave an impression on players even if players aren’t playing anymore.  Although the player base for these types of games may be smaller compared to other bigger AAA titles, the reception for these games range from mostly positive to overwhelmingly positive, highlighting the fact that despite having fewer overall players; a large percentage of those players have positive experiences when interacting with games similar to our brand.
+
+![Store page summary](https://user-images.githubusercontent.com/89680787/164862527-f5cc6196-3cc1-444d-a76d-1f89cedcc569.png)
+
+
+![Statistics](https://user-images.githubusercontent.com/89680787/164862545-eaf60a72-c543-4b43-92ba-6752d91141d4.png)
+
+
+
+
+
