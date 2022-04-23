@@ -1,3 +1,5 @@
+[Home](https://github.com/Game-Maker-Extra-Friends/TimelyManor/wiki)
+
 ## Artists - Bethany Stimpson, Jordan Kumar, Vivian Vu
 Artists work from design briefs and concept art to make the game’s 2D or 3D assets and all the visual elements required to put a game together, including characters, objects, textures, assets, environments, props, vehicles, weapons, etc.
 
