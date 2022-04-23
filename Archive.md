@@ -5,7 +5,7 @@ The Patterson Family (Past): A nuclear family from the 1960’s that have recent
 
 * **Marianne:** Mother, Horrified and tormented by the man in the wall, desperately trying to avoid the situation. Is originally chosen by the house, but is haunted by the idea so much, she instead offers her children in her place. When her son is taken, she seemingly knows his ultimate fate.
 
-* ** Benjamin:** Son, keeps isolated and shows signs of communicating with the house in some way. He is eventually chosen and consumed by the house. Reappears in the present as an aged kid whom the Friends encounter. Has a panicked reaction before jumping out of existence.
+* **Benjamin:** Son, keeps isolated and shows signs of communicating with the house in some way. He is eventually chosen and consumed by the house. Reappears in the present as an aged kid whom the Friends encounter. Has a panicked reaction before jumping out of existence.
 
 * **Samantha:** Daughter, first notices the signs of a mysterious person in the house. Is excited with the new house, wishing to explore it, but becomes uncomfortable as she believes someone is living within the manor. Has a close encounter with the man.
 
