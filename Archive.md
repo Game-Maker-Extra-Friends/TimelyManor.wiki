@@ -1,6 +1,6 @@
 # Characters
 
-***
+
 
 The Patterson Family (Past): A nuclear family from the 1960’s that have recently started a new chapter in their lives, moving into a fantastic Manor after Patrick acquired a high paying  job. The family has mixed opinions on the house at first, but grows afraid and paranoid after they find signs of another person living within the house.
 
@@ -30,7 +30,7 @@ The Patterson Family (Past): A nuclear family from the 1960’s that have recent
 
 ***
 
-## Floor plans
+# Floor plans
 ![Floor_Plan_Floor2](https://user-images.githubusercontent.com/89680787/164874073-0ac70e27-2f6c-4fd3-9736-e24bb6b31a2f.png)
 
 ![Floor_Plan_Floor1 (1)](https://user-images.githubusercontent.com/89680787/164874074-dcd2f418-58da-47fa-afb4-6f86a11e58f8.png)
@@ -43,7 +43,7 @@ The Patterson Family (Past): A nuclear family from the 1960’s that have recent
 
 
 
-## Concept art and visual references
+# Concept art and visual references
 
 ![TM_Bookshelf_Future_Colouring_01](https://user-images.githubusercontent.com/89680787/164874186-23286b85-6448-49d7-ae19-3474539e1b96.png)
 
