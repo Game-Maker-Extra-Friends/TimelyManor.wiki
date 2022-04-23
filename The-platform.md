@@ -4,6 +4,8 @@ Sydney Butler in Online Tech Tips (2021) states that “consoles are easier for 
  
  
  
+***
+
  
  
 Our project, Timely Manor, is uniquely suited to PC controls wise, as mouse is better for investigating an environment than a controller stick, for a superior camera control.
