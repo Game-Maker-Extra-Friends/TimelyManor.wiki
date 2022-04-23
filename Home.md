@@ -5,7 +5,8 @@
  
  
  
-Timely Major is a narrative-driven exploration game where you play as a detective tasked with investigating the disappearance within an abandoned manor. Upon finding a dead body, the player begins investigating further into the manor by interacting with various items around the manor for information. 
+Timely Manor is a mystery adventure game with a focus on exploration, environmental storytelling and puzzles. Players take on the role of detective, tasked with investigating the disappearance of a man within a mysterious Manor. As the player ventures deep into the manor, they will slowly uncover an unusual narrative surrounding the Manors inhabitants, by travelling through two distinct time periods that are more related than they initially seem. Players solve the game's mysteries by exploring the manor through both time periods, investigating each room and slowly piecing together the clues that form into a cohesive narrative.
+
 
 
 # Index
