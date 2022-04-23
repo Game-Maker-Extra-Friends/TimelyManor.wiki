@@ -1,7 +1,8 @@
-Welcome to the TimelyManor wiki!
 
 
-![](https://ibb.co/kKLHq5n)
+![Timely Manor logo](https://user-images.githubusercontent.com/89680787/164844987-f14cb465-0c47-47c0-9ade-11a64470c37c.png)
+
+
 
 
 
