@@ -1,4 +1,7 @@
 ## Characters
+
+***
+
 The Patterson Family (Past): A nuclear family from the 1960’s that have recently started a new chapter in their lives, moving into a fantastic Manor after Patrick acquired a high paying  job. The family has mixed opinions on the house at first, but grows afraid and paranoid after they find signs of another person living within the house.
 
 * **Patrick**: Father, protective family man who grows increasingly paranoid upon seeing signs of someone living in their home. Becomes obsessed with rooting out the problem, eventually resulting in an accident that leaves him in the hospital.
@@ -25,12 +28,20 @@ The Patterson Family (Past): A nuclear family from the 1960’s that have recent
 
 
 
+***
+
 ## Floor plans
 ![Floor_Plan_Floor2](https://user-images.githubusercontent.com/89680787/164874073-0ac70e27-2f6c-4fd3-9736-e24bb6b31a2f.png)
 
 ![Floor_Plan_Floor1 (1)](https://user-images.githubusercontent.com/89680787/164874074-dcd2f418-58da-47fa-afb4-6f86a11e58f8.png)
 
 ![Floor_Plan_Both](https://user-images.githubusercontent.com/89680787/164874077-4698227a-fb36-48ea-9887-e92c0e0636ae.png)
+
+
+
+***
+
+
 
 ## Concept art and visual references
 
