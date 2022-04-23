@@ -5,7 +5,7 @@ The Patterson Family (Past): A nuclear family from the 1960’s that have recent
 
 * **Marianne:** Mother, Horrified and tormented by the man in the wall, desperately trying to avoid the situation. Is originally chosen by the house, but is haunted by the idea so much, she instead offers her children in her place. When her son is taken, she seemingly knows his ultimate fate.
 
-*** Benjamin:** Son, keeps isolated and shows signs of communicating with the house in some way. He is eventually chosen and consumed by the house. Reappears in the present as an aged kid whom the Friends encounter. Has a panicked reaction before jumping out of existence.
+* ** Benjamin:** Son, keeps isolated and shows signs of communicating with the house in some way. He is eventually chosen and consumed by the house. Reappears in the present as an aged kid whom the Friends encounter. Has a panicked reaction before jumping out of existence.
 
 * **Samantha:** Daughter, first notices the signs of a mysterious person in the house. Is excited with the new house, wishing to explore it, but becomes uncomfortable as she believes someone is living within the manor. Has a close encounter with the man.
 
@@ -13,7 +13,7 @@ The Patterson Family (Past): A nuclear family from the 1960’s that have recent
 
 * **The Gang**: A group of adolescent friends find the mansion years later, abandoned in the hills. They decide to use it as a clubhouse. One day, the friends discover they cannot leave the mansion grounds, and begin to turn on each/other.
 
-* Delilah is a quieter woman who is close friends with Joey. Although she doesn’t particularly fit in with the wilder side of the gang, she still enjoys their company. She feels particular unease inhabiting the abandoned house, but Joey convinces her to tag along. While spending time within the house, she sees glimpses into the Manor’s past, similarly to the detective. While stuck in the manor, she mainly sticks behind Joey’s leadership, appearing unfocused as the Manor further seeps into her brain. Eventually after Joey is killed, Delilah snaps, killing Damon in believed self defence, before retreating to the basement.  (chosen by house)
+* **Delilah** is a quieter woman who is close friends with Joey. Although she doesn’t particularly fit in with the wilder side of the gang, she still enjoys their company. She feels particular unease inhabiting the abandoned house, but Joey convinces her to tag along. While spending time within the house, she sees glimpses into the Manor’s past, similarly to the detective. While stuck in the manor, she mainly sticks behind Joey’s leadership, appearing unfocused as the Manor further seeps into her brain. Eventually after Joey is killed, Delilah snaps, killing Damon in believed self defence, before retreating to the basement.  (chosen by house)
 
 * **Joey** is the adventurous charismatic member of the gang who always pulls the gang into new adventures. He ties the gang together by being close friends with everybody. He first discovers the manor on a wilderness trek, and decides to convert it with his friends into a new clubhouse. When Christine first disappears, Joey does his best to keep the group together, but Kabir and Damon quickly turn on him, blaming him for the predicament they’re in. After Kabir runs away, Joey and Damons arguments increase, eventually resulting in a violent confrontation, in which Damon kills Joey.
 
