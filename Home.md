@@ -12,3 +12,5 @@ Timely Major is a narrative-driven exploration game where you play as a detectiv
 # Index
 [The team](https://github.com/Game-Maker-Extra-Friends/TimelyManor/wiki/The-team)
 
+[The platform](https://github.com/Game-Maker-Extra-Friends/TimelyManor/wiki/The-platform)
+
