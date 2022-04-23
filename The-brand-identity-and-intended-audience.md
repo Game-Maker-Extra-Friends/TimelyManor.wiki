@@ -1,3 +1,5 @@
+[Home](https://github.com/Game-Maker-Extra-Friends/TimelyManor/wiki)
+
 ## What makes your product unique in terms of its branding?
 With our product’s branding; unlike other walking simulator games in the market, the unique aspect would be the time travel aspect that would connect two time periods in an interconnected narrative. 
 
