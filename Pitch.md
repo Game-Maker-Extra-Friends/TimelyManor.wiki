@@ -5,6 +5,6 @@
 
 [Timely Manor YouTube Pitch link ](https://www.youtube.com/watch?v=MsdjWowSWPA)
 
-https://user-images.githubusercontent.com/89680787/164884759-5e180b7d-4185-4cab-bfc6-7ff24a27a8fe.mp4
+
 
 
