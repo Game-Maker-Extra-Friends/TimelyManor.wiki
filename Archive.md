@@ -1,3 +1,5 @@
+[Home](https://github.com/Game-Maker-Extra-Friends/TimelyManor/wiki)
+
 # Characters
 
 
