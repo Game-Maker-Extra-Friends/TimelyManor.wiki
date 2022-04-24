@@ -6,7 +6,7 @@ Timely Manor is built upon three core pillars which define the structure of our 
  
 
  
-## Intrinsic Exploration
+**Intrinsic Exploration**
 
 The exploration elements in Timely Manor is what the players will spend the majority of their time interacting with, as such, it's essential that the player is motivated to explore the manor from their own desires. We have taken steps to ensure that exploration feels second nature to the player through partial non-linearity.
 
@@ -19,8 +19,7 @@ To ensure our players don’t lose interest in exploration, our clues are writte
  
  
  
-
-## Environmental Storytelling
+**Environmental Storytelling**
 
 Timely Manors' story is both the main motivator and reward for the player's success in the game. The gradual stream of unlocking new story information through exploration serves as a constant positive motivator for the player to continue playing.
 
