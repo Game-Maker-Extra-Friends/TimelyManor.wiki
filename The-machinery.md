@@ -13,10 +13,12 @@ The exploration elements in Timely Manor is what the players will spend the majo
 Although the greater structure of Timely Manor is linear, the structure is rather open as the player is given multiple rooms to explore at a time. This allows the player to carve their own unique path through each chapter of the game by collecting information in their own unique order. We plan on introducing the exploration mechanics through our limited first room, the murder scene. 
 
 A murder is thematically linked to investigation, so our players will subconciously explore the scene surrounding the crime, picking up important clues. After learning the basic investigation mechanics from this scene, the player is then led to four rooms, each with two time periods, all of which can be explored in any order. The player is given freedom to piece together the mystery at their own pace, allowing the exploration to be driven by the player, instead of the game.
-
+ 
+ 
+ 
 ![BE3C16B3-9C76-44CF-80D3-2DED328BDDFF](https://user-images.githubusercontent.com/89680787/164965347-9a59d479-2562-4a2d-b49b-523931b3fef1.png)
-
-
+ 
+ 
 To ensure our players don’t lose interest in exploration, our clues are written in a way that links them to one another. Each clue the player can find will only provide a small piece of the grander narrative within Timely Manor, which slowly piece together within the player's journal. Clues often hint at the locations of other clues, which gravitates the player towards another area they have not yet explored. Our many scattered clues provide gradual feelings of reward to the player by demonstrating they are progressing the game and unlocking more story and puzzle opportunities as a reward.
  
  
@@ -27,19 +29,20 @@ To ensure our players don’t lose interest in exploration, our clues are writte
 Timely Manors' story is both the main motivator and reward for the player's success in the game. The gradual stream of unlocking new story information through exploration serves as a constant positive motivator for the player to continue playing.
 
 As the player explores deeper into the Manor, the many rooms they find will paint the story of the Manor's previous inhabitants. Each room provides a different vignette of the Manors' inhabitants that combine  together to tell a fraction of the story. For example, each room in the West Wing hosts a different conversation between members of the gang, which all fit together to show how the gang spent their first few weeks within the Manor.
-
+ 
+ 
 ![7778D363-A971-4295-AC07-7FADC49B0434](https://user-images.githubusercontent.com/89680787/164965419-8ae19ee0-b733-4619-86c4-5c7c925ba365.png)
-
-
+ 
+ 
 A secondary narrative is also available thanks to the time travel mechanics. Each room has a past variant which tells the story of a family that lived in the Manor decades ago. Initially, this storyline compliments the main narrative as well as points the player in the direction of new clues, however as the player progresses they begin to discover these two narratives are more interlinked than they initially seem.
 
 Our artwork and environments are essential for successful storytelling. The designers plan out each room individually, deciding what the room should contain and what objects are essential to the storyline. We also brainstorm other ideas for what miscellaneous objects would fit in this room, and if there's any way we can alter their appearance to further demonstrate the events of the room. The artists then split the assets amongst themselves to bring the room to life.
-
-
+ 
+ 
 ![FEEE6E8F-2017-42B8-805F-7467313BD0B9](https://user-images.githubusercontent.com/89680787/164965456-0312fd83-c79f-47bd-9eb4-f221d0f4b529.png)
-
-
-
+  
+  
+ 
 **Puzzles** 
 
 The Puzzles in Timely Manor are the challenges the player will face throughout their game, and are a culmination of the first two pillars. The puzzles are designed to test the player on everything they have learnt so far, but are built upon the wealth of information the player has received, so they have a reliable source of information and hopefully are not stumped on what to do.
@@ -49,9 +52,10 @@ Each section of the game culminates in a larger puzzle that requires most, if no
 Our puzzles are focused on the environment the player is exploring, and challenges their knowledge of the locations and the story in order to succeed. Some puzzles require information acquired in the player's notes to effectively solve, while others may be more logic focused, estimating what the characters in the story might do.
 
 One key aspect of the puzzles is the time travel, as players will often be required to look carefully for differences between the time periods in order to find what they are looking for. Alternatively, a key item in the past will incentivise the player to look for its whereabouts  in the future, or vice versa.
-
+ 
+   
 ![9DEA4930-8A09-4295-AC54-98E986F4678C](https://user-images.githubusercontent.com/89680787/164965504-043943a4-aea6-4f1b-a25d-0d7a4fddbdf5.png)
-
+  
 
 ***
 
@@ -73,9 +77,9 @@ Investigation Mode is the primary way for the player to interact with the world.
 The player is able to travel between two different periods of time, the idealistic past and the desolate present. Each of these time periods use the same layout of rooms, but their contents are drastically altered between the two states. The time travel is completely controlled by the player, as we believed it would be more exciting for the player to have the agency of freely switching time periods at their whim.
 
 The Time Travel mechanic adds another layer to the Investigation of the Manor. Every room has a past and present variation, meaning that the player will need to investigate every area twice. This provides more places to use the Investigation Mode, as well as more Journals and Notes for the player to fill in. Often, the player will need to contrast the two timelines against each other in order to successfully find everything within the Manor.
- 
- 
- 
+   
+   
+   
 ![F67BF874-3D1F-4A4A-A5E0-696C674C6E37](https://user-images.githubusercontent.com/89680787/164965613-c3e337ec-6b20-46d8-9bce-9edee52faa19.png)
 
 
