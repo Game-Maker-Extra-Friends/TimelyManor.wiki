@@ -8,6 +8,7 @@ Timely Manor is built upon three core pillars which define the structure of our 
  
 
 **Intrinsic Exploration**
+
 The exploration elements in Timely Manor is what the players will spend the majority of their time interacting with, as such, it's essential that the player is motivated to explore the manor from their own desires. We have taken steps to ensure that exploration feels second nature to the player through partial non-linearity.
 
 Although the greater structure of Timely Manor is linear, the structure is rather open as the player is given multiple rooms to explore at a time. This allows the player to carve their own unique path through each chapter of the game by collecting information in their own unique order. We plan on introducing the exploration mechanics through our limited first room, the murder scene. 
@@ -20,7 +21,8 @@ To ensure our players don’t lose interest in exploration, our clues are writte
  
  
 
-**Environmental Storytelling **
+**Environmental Storytelling**
+
 Timely Manors' story is both the main motivator and reward for the player's success in the game. The gradual stream of unlocking new story information through exploration serves as a constant positive motivator for the player to continue playing.
 
 As the player explores deeper into the Manor, the many rooms they find will paint the story of the Manor's previous inhabitants. Each room provides a different vignette of the Manors' inhabitants that combine  together to tell a fraction of the story. For example, each room in the West Wing hosts a different conversation between members of the gang, which all fit together to show how the gang spent their first few weeks within the Manor.
@@ -34,6 +36,7 @@ Our artwork and environments are essential for successful storytelling. The desi
 
 
 **Puzzles** 
+
 The Puzzles in Timely Manor are the challenges the player will face throughout their game, and are a culmination of the first two pillars. The puzzles are designed to test the player on everything they have learnt so far, but are built upon the wealth of information the player has received, so they have a reliable source of information and hopefully are not stumped on what to do.
 
 Each section of the game culminates in a larger puzzle that requires most, if not all of the information from that area. Players may find information they cannot deem the purpose of initially, which may become clearer as they further explore the Manor. By exploring the Manor and understanding the story, the player will have more and more pieces they can use to solve the puzzle. While the player may not need to find every clue to advance an area, the puzzle will become easier the more thoroughly they explore each location.
@@ -47,17 +50,20 @@ One key aspect of the puzzles is the time travel, as players will often be requi
 ***
 
 # Mechanics 
+
 In order to fulfil the requirements of our three core pillars, our key mechanics involve giving the player agency to explore the world, as well as gentle guidance behind the scenes to keep the player on the right track. Timely Manor revolves around the usage of four core mechanics, two of which are actively controlled by the player, while the other two are passively evolved by the player interacting with more items and objects throughout the game. 
 
 Our active mechanics are the player's ability to time travel between two states of the manor, and the investigation mode they can use to uncover its secrets. The passive mechanics are the journal system, which makes observations about the environment and advances the main story, as well as the notes system, which makes note of every clue the player has uncovered.
 
 **Investigation Mode**
+
 Investigation Mode is the name for an active mechanic controlled by the player. It refers to the player's ability to investigate certain objects in the environment to search for clues. The player activates this mechanic by walking up to specific objects highlighted by a rune and pressing the interact button. The camera will then shift from the player to lock onto the object, allowing the player to freely click and interact with the object to search for clues or other notable information.
 
 Investigation Mode is the primary way for the player to interact with the world. By using Investigation Mode, players find information that adds to their Journal and Notes, triggering new voiced observations from the detective as well as providing more information to piece the manor's stories together and solve its puzzles.
  
  
 **Time Travel (Active)**
+
 The player is able to travel between two different periods of time, the idealistic past and the desolate present. Each of these time periods use the same layout of rooms, but their contents are drastically altered between the two states. The time travel is completely controlled by the player, as we believed it would be more exciting for the player to have the agency of freely switching time periods at their whim.
 
 The Time Travel mechanic adds another layer to the Investigation of the Manor. Every room has a past and present variation, meaning that the player will need to investigate every area twice. This provides more places to use the Investigation Mode, as well as more Journals and Notes for the player to fill in. Often, the player will need to contrast the two timelines against each other in order to successfully find everything within the Manor.
@@ -67,6 +73,7 @@ The Time Travel mechanic adds another layer to the Investigation of the Manor. E
  
 
 **Journal (Passive)**
+
 The journal is a passive mechanic that gradually evolves as the player explores the Manor. The player's detective avatar will make observations regarding various aspects of the Manor, such as the rooms, clues, or differences between time periods. As the player explores the Manor further, the journal will begin to automatically organise the information gathered by the player into a readable narrative of events.
 
 The Journal helps players keep track of the narrative, and is fueled by the players' investigations and time travel. The Journal can assist players’ investigations by highlighting what key information is missing in a passage, such as the absence of a key item that influenced the narrative of a room.
@@ -76,6 +83,7 @@ The Journal helps players keep track of the narrative, and is fueled by the play
  
 
 **Notes (Passive)**
+
 Whereas the Journal is an evolving assortment of the player's information into a narrative, the notes are instead a direct recollection of everything the player has discovered. The notes collect every clue the player has found and the information relating to it such as the room and time period it was found within.
 
 The notes are a more reliable reference in relation to the game's puzzles. A more direct written out list of information the player has gathered is a useful reference guide for where they may need to search next, or what clues they have yet to find a use for.
@@ -83,6 +91,7 @@ The notes are a more reliable reference in relation to the game's puzzles. A mor
  
  
 **Puzzles**
+
 All of these mechanics help solve the diegetic puzzles found within each wing of the Manor. In order to progress, players will need to review all the information they have gathered into the Journal and Notes to inquire where they will need to search next. The Investigation Mode and Time Travel are essential for solving these puzzles, as the player will need to take a more in-depth look at the Manors' rooms with new contexts. For example, the player may find a torn up book in the present, then switch into the past to find it contains a vital code for a clue. 
 
 
