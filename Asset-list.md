@@ -51,4 +51,4 @@ Future: more decayed, perhaps a visible sponge or something.
 
 **Lamp (P):** Ornate, sits on top of the table. 2D texture that follows the player. 
 
-**[]*Painting (P/F):** A painting that leads the players through the Manor towards another hidden clue. Since the painting puzzle leads through multiple rooms, artists will not need to worry about creating it in semester one.
+**[]Painting (P/F):** A painting that leads the players through the Manor towards another hidden clue. Since the painting puzzle leads through multiple rooms, artists will not need to worry about creating it in semester one.
