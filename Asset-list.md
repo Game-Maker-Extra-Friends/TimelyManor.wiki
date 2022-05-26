@@ -14,8 +14,8 @@ Future: Glasses and alcohol bottles are scattered across the table. A party has 
 Past: Large amount of fancy books, neatly arranged on the shelf. The book from the future is here, but in a slightly different position, and missing the white fingerprint.
 Future: The shelves are collapsed and most books are missing. One book that's fallen to a lower section of the shelf is marked with a white fingerprint.
 
-**_*White Fingerprint Book (P/F):_** An open view of a book. Don’t worry about the book's exterior, that should be visible on the bookshelf, but does not need to be made as a separate asset.
-Past: The book opens to pages that document the original history of the Manors' construction. The book can have scribbles as the text, but can they appear “Printed” if possible??
+**_*White Fingerprint Book (P/F):_** An open view of a book.
+Past: The book opens to pages that document the original history of the Manors' construction.
 Future: Paper scraps at the book's spine show that the pages have been torn out. A small baggie of white powder is placed within the book.
 
 **_*Fireplace (P/F):_** A classic brick fireplace with a chimney leading to the ceiling
@@ -53,3 +53,47 @@ Future: more decayed, perhaps a visible sponge or something.
 **_Lamp (P):_** Ornate, sits on top of the table. 2D texture that follows the player. 
 
 **_*[]Painting (P/F):_** A painting that leads the players through the Manor towards another hidden clue. Since the painting puzzle leads through multiple rooms, artists will not need to worry about creating it in semester one.
+
+# Green room
+
+**_*Plants (P/F):_** Different types of houseplants to be placed into the raised flower beds.
+Past: There are a large variety of flowers and plants with vibrant colours. Tulips, Daisies, and Periwinkles are important to the third puzzle, their size, shape and colour should stand out from the rest and from each other. 
+Future: A large majority of the flowers and plants have withered due from decades of neglect.
+
+**_*Raised flower bed (F/P):_** A raised wooden flower bed that houses the majority of the different plants and flowers
+Past: The flower bed is in pristine condition, there are a lot of flowers contained in it that you barely see the soil.
+Future: With the flowers and plants now withered, only soil is contained in it. One of the sides seems to have broken, resulting in soil seeping out onto the ground lowering the soil level in the flower bed. 
+ 
+**_Flower pots (F/P):_** Cylindrical clay pots housing plants.
+Past: Pristine clay pots in a burnt orange colour. Notably, one flower pot near the corner of the room remains shattered, even in the past.
+Future: Some pots have been smashed with shards of the pot scattered around the room, those that remain have cracks showing on the surface.
+
+**_*Window (P/F):_** Repeating window texture that sits on the east wall along with the roof due to the greenhouse having a glass roof. In both timelines, the windows are the main light source for the room.
+Past: Pristine, warm orange sunlight beaming through the windows
+Future: One or two windows are Completely shattered, leaving a hole for Joey and the gang to enter through. Glass is blue from the moonlight. 
+
+**_*Table (P/F):_** A small circular wooden table used for tea
+Past: A pristine oak table with a tea set in the middle
+Future: The table is in disrepair and no longer standing. Bits of the tea set remain on the floor. Joeys map is placed over the top of the table
+
+**_Two stools (P/F):_** Stools with a cushion top and a wooden base
+Past: Made from a similar oak to match the table. 
+Future: One of the chairs is missing while the other one is located in the corner of the greenhouse.
+
+**_*Brick (F):_** A brick that’s found on the ground used by Joey to break the glass windows to enter the manor.
+
+**_*Safe (P/F):_** A metal safe located underneath one of the flower beds. A manual lock that requires a key from the fireplace/
+Past: The safe door is open, angled in a way where the player cannot see the code. Inside is a gun 
+Future: The safe has more signs of decay, but is sealed tight. When players are able to open the safe, a red leather book is inside
+
+**_*Joey’s Map (F):_** Found on the table . A very rough sketch of the layout of the manor’s west wing, with humorous annotations regarding what Joey plans to do with the place.
+
+**_*Gun (P):_** A new revolver Patrick required in order to defend his home
+
+**_*Red Book (F):_** An unlabelled leatherbound red book. There is a simplistic engraving of an eastern dragon on the front, breathing fire.
+
+**_*Joey’s Greenhouse Diary (F):_** Found sticking out of the flowerbeds. Recounts Joey first finding the place, and his initial discussions with Delilah, Christine and Kabir.
+
+**_Rubbish (F):_** General signs of damage/debris across the room. Maybe shattered glass, or paper scabs.
+
+**_Samantha’s Transcript (P):_** a red piece of paper covered in messy childish writing, placed in the hallway outside the Greenhouse. Don't worry about this one until uni break/semester 2
