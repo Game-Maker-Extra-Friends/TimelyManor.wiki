@@ -96,4 +96,4 @@ Future: The safe has more signs of decay, but is sealed tight. When players are 
 
 **_Rubbish (F):_** General signs of damage/debris across the room. Maybe shattered glass, or paper scabs.
 
-**_Samantha’s Transcript (P):_** a red piece of paper covered in messy childish writing, placed in the hallway outside the Greenhouse. Don't worry about this one until uni break/semester 2
+**_Samantha’s Transcript (P):_** a red piece of paper covered in messy childish writing, placed in the hallway outside the Greenhouse.
