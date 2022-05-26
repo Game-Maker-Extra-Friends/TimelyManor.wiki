@@ -1,11 +1,12 @@
 # Key
-P), (F), (P/F) = This item is only in the past/ only in the future/ in both the past and the future
-* =  This item can be investigated, or contains a clue important to the story
-[] = This asset 
- - = A variant of this asset, explained in more detail
+(P), (F), (P/F) **=** This item is only in the past/ only in the future/ in both the past and the future
+* **=**  This item can be investigated, or contains a clue important to the story
+[] **=** This asset 
+ - **=** A variant of this asset, explained in more detail
+
 
 ## Family room
-**Living Room Table 3D (P/F):** A wooden table viewed from top down.
+**_*Living Room Table 3D (P/F):_** A wooden table viewed from top down.
 Past: Board game on table, pieces are knocked over and disrupted, insinuating the game has been interrupted.
 Future: Glasses and alcohol bottles are scattered across the table. A party has taken place here. Joey Diary Entry here
 
