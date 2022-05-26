@@ -5,7 +5,7 @@ _*_ **=**  This item can be investigated, or contains a clue important to the st
 
 [] **=** This asset 
 
-- **=** A variant of this asset, explained in more detail
+_-_ **=** A variant of this asset, explained in more detail
 
 
 # Family room
