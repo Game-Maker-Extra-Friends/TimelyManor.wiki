@@ -1,22 +1,22 @@
 # Key
 (P), (F), (P/F) **=** This item is only in the past/ only in the future/ in both the past and the future
-* **=**  This item can be investigated, or contains a clue important to the story
+_*_ **=**  This item can be investigated, or contains a clue important to the story
 [] **=** This asset 
- - **=** A variant of this asset, explained in more detail
+- **=** A variant of this asset, explained in more detail
 
 
 # Family room
 **_*Living Room Table 3D (P/F):_** A wooden table viewed from top down.
-Past: Board game on table, pieces are knocked over and disrupted, insinuating the game has been interrupted.
-Future: Glasses and alcohol bottles are scattered across the table. A party has taken place here. Joey Diary Entry here
+* Past: Board game on table, pieces are knocked over and disrupted, insinuating the game has been interrupted.
+* Future: Glasses and alcohol bottles are scattered across the table. A party has taken place here. Joey Diary Entry here
 
 **_*Bookshelf (P/F):_** Tall & wooden, decorated to look extravagant.
-Past: Large amount of fancy books, neatly arranged on the shelf. The book from the future is here, but in a slightly different position, and missing the white fingerprint.
-Future: The shelves are collapsed and most books are missing. One book that's fallen to a lower section of the shelf is marked with a white fingerprint.
+* Past: Large amount of fancy books, neatly arranged on the shelf. The book from the future is here, but in a slightly different position, and missing the white fingerprint.
+* Future: The shelves are collapsed and most books are missing. One book that's fallen to a lower section of the shelf is marked with a white fingerprint.
 
 **_*White Fingerprint Book (P/F):_** An open view of a book.
-Past: The book opens to pages that document the original history of the Manors' construction.
-Future: Paper scraps at the book's spine show that the pages have been torn out. A small baggie of white powder is placed within the book.
+*Past: The book opens to pages that document the original history of the Manors' construction.
+*Future: Paper scraps at the book's spine show that the pages have been torn out. A small baggie of white powder is placed within the book.
 
 **_*Fireplace (P/F):_** A classic brick fireplace with a chimney leading to the ceiling
 -Past: The fire is active but just still (no animation). A fire poker placed at the fireplaces’ side can be observed by the detective. 
