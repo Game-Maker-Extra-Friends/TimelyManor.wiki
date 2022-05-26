@@ -27,9 +27,9 @@ Future: Paper scraps at the book's spine show that the pages have been torn out.
 -Past: A few holes (from the fire poker) made in the floorboards
 -Future: A large pitch black hole that replaces the many small holes. Besides the hole, lies a crumpled up note
 
-Floorboards Note (F): An opened scrap of paper with a private message hidden from Kabir to Christine. Text is scribbles.
+**Floorboards Note (F):** An opened scrap of paper with a private message hidden from Kabir to Christine. Text is scribbles.
 
-*Rug (P): A nice basic rug that sits under the table in the room. Parts of the carpet have been clenched, indicating someone was grabbing it tightly. 
+**Rug (P):** A nice basic rug that sits under the table in the room. Parts of the carpet have been clenched, indicating someone was grabbing it tightly. 
 
 **Wallpaper (P/F):** Torn wallpaper
 Past: Do what you think works here. Simple stripes or some other pattern, just looping around the room
