@@ -1,7 +1,10 @@
 # Key
 (P), (F), (P/F) **=** This item is only in the past/ only in the future/ in both the past and the future
+
 _*_ **=**  This item can be investigated, or contains a clue important to the story
+
 [] **=** This asset 
+
 - **=** A variant of this asset, explained in more detail
 
 
