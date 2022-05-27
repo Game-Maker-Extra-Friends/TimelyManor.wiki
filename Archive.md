@@ -39,6 +39,9 @@ The Patterson Family (Past): A nuclear family from the 1960’s that have recent
 
 ![Floor_Plan_Both](https://user-images.githubusercontent.com/89680787/164874077-4698227a-fb36-48ea-9887-e92c0e0636ae.png)
 
+![2ED9159D-A225-43F8-A7AC-BBAE61D0D30E](https://user-images.githubusercontent.com/89680787/170623725-1646e7ef-a76e-476e-9e22-f4005c438214.jpeg)
+
+![96E5B401-98DE-47DD-A2BD-0C70E002FAAD](https://user-images.githubusercontent.com/89680787/170623734-1333e443-c3ef-4634-a873-3734ca9dba69.jpeg)
 
 
 ***
