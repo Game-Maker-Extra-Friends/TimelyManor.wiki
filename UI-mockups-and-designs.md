@@ -15,3 +15,10 @@
 
 # UI designs
  
+![BCB89F1E-41E6-4FE1-9C12-EDB79B1611FB](https://user-images.githubusercontent.com/89680787/170625213-57b5afa6-717a-4b0f-90cd-4db46f020e65.png)
+
+![7DFCCAEB-B460-4AF8-8711-DF69AAD3F90F](https://user-images.githubusercontent.com/89680787/170625253-47d8fa97-f72a-45fd-a350-5cb4a3a30f95.png)
+
+![549E3BC0-AED9-4C37-899B-203C666B72EC](https://user-images.githubusercontent.com/89680787/170625256-ce66587e-b301-4aa5-b6fe-b35f2cdef909.png)
+
+![0AFB1F09-85C0-486B-8F76-C3545E6523DA](https://user-images.githubusercontent.com/89680787/170625262-55745023-b377-401f-89ed-d1b01233d188.png)
