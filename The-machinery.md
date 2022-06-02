@@ -52,11 +52,26 @@ Each section of the game culminates in a larger puzzle that requires most, if no
 Our puzzles are focused on the environment the player is exploring, and challenges their knowledge of the locations and the story in order to succeed. Some puzzles require information acquired in the player's notes to effectively solve, while others may be more logic focused, estimating what the characters in the story might do.
 
 One key aspect of the puzzles is the time travel, as players will often be required to look carefully for differences between the time periods in order to find what they are looking for. Alternatively, a key item in the past will incentivise the player to look for its whereabouts  in the future, or vice versa.
- 
-   
+
+By combining these elements together; the players must open the secret passage to the hidden compartment in Samantha’s room, and then open the passage inside there to the east wing. To do this, the player needs to accomplish three tasks. Every puzzle in the demo feeds into one of these three goals:
+1. Access to Samantha's Room
+2. Key to secret room (Future)
+3. General Knowledge of the room (Past)
+
+**Samantha's Room**<br />
+When the player begins in the present, both bedroom doors are locked, preventing the player from accessing both the bedrooms. This forces the player to utilise their travel travel abilities to the past where they find that only Ben’s bedroom door is open and from there they are able to travel back to the future, appearing inside the locked room. Now that they are inside the future bedrooms, the player will be able to unlock both doors in the future along with travelling back from Samantha’s future bedroom, and appearing in Samantha’s bedroom in the past where they will unlock the final door which fully opens up all rooms in the West Wing. 
+<img src="https://user-images.githubusercontent.com/88585790/171549333-45cbd430-9f6a-43fc-8142-abbadb164d32.png" width="60%" height="60%">
+
+**Key to secret room**<br />
+The key required to unlock the secret passage will be separated into three different books which will be scattered across different areas in the Manor, requiring the player to explore different rooms for notes and clues, and extrapolating the information acquired to solve three puzzles tied to the books.  
+
+The first of these puzzles will have the player searches Joey’s body in the main hall to find pages torn from the family room book, however they are too bloodstained to read. Interacting with the family room book in the future will reveal a bag of drugs amongst torn pages along with a sequence of arrows, indicating the location of the bricks from the centre. Whereas interacting with the book in the past will provide crucial information about the fireplace and that the bricks themselves are switches. When inputting the correct sequence of bricks opens a compartment with a key that the player can click on to place it in their inventory. Using the key, the player will be able to unlock a safe within the greenhouse, but only in the future as the safe itself is no longer obstructed.     
 ![9DEA4930-8A09-4295-AC54-98E986F4678C](https://user-images.githubusercontent.com/89680787/164965504-043943a4-aea6-4f1b-a25d-0d7a4fddbdf5.png)
   
+The second puzzle requires the player to follow a series of paintings, interacting with each and observing how aspects in the painting themselves seem out of place, which will point the player in the direction of the next painting. Despite knowing the direction of the next painting, players will find that a painting is missing in the current time period that they are within which will require them to switch in-between the two time periods to continue the trail, ultimately leading them to the final painting in Ben's Bedroom. After interacting with all eight paintings and the title, the player can use that information to locate one of the books.<br />
+<img src="https://user-images.githubusercontent.com/88585790/171552561-28731d21-3288-4174-8f74-6ddf2bb55387.png" width="60%" height="60%">
 
+For the final puzzle, the player will need to travel back to the past and use the three flowers in the garden to solve the puzzle in the Future Main Hall. By following Samantha's diary entry, players lead themselves back in the Main Hall to find a latch in the wall with a lock attached in the past which they can’t access. And through their experience of the mechanics, travel back to the future, with the latch now open to reveal a combination lock that requires the player to put in the corresponding flower silhouette and colours from the garden which is only in the past. And doing so will unlock one of three books. 
 ***
 
 # Mechanics 
