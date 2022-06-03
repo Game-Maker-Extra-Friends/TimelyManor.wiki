@@ -59,7 +59,7 @@ By combining these elements together; the players must open the secret passage t
 3. General Knowledge of the room (Past)
 
 **Samantha's Room**<br />
-When the player begins in the present, both bedroom doors are locked, preventing the player from accessing both the bedrooms. This forces the player to utilise their travel travel abilities to the past where they find that only Ben’s bedroom door is open and from there they are able to travel back to the future, appearing inside the locked room. Now that they are inside the future bedrooms, the player will be able to unlock both doors in the future along with travelling back from Samantha’s future bedroom, and appearing in Samantha’s bedroom in the past where they will unlock the final door which fully opens up all rooms in the West Wing. 
+When the player begins in the present, both bedroom doors are locked, preventing the player from accessing both the bedrooms. This forces the player to utilise their travel travel abilities to the past where they find that only Ben’s bedroom door is open and from there they are able to travel back to the future, appearing inside the locked room. Now that they are inside the future bedrooms, the player will be able to unlock both doors in the future along with travelling back from Samantha’s future bedroom, and appearing in Samantha’s bedroom in the past where they will unlock the final door which fully opens up all rooms in the West Wing.<br /> 
 <img src="https://user-images.githubusercontent.com/88585790/171549333-45cbd430-9f6a-43fc-8142-abbadb164d32.png" width="60%" height="60%">
 
 **Key to secret room**<br />
