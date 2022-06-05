@@ -6,4 +6,4 @@
 # Updated schedule end of Semester 1
 ![93E88C38-4F7B-4489-89D5-865DE4DFBCDE](https://user-images.githubusercontent.com/89680787/172035787-196ef94e-8c96-4165-86fa-c00d5381fe9e.jpeg)
 
-Green room was not able to be completed by end of semester as scheduled and clue were placed in family room but no dialogue has been added yet
+Green room was not able to be completed by end of semester as scheduled and clue were placed in family room but no dialogue has been added yet.
