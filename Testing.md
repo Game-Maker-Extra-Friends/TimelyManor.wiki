@@ -2,7 +2,7 @@
 
 <body>
 
-rgb(255, 122, 89)
+color:%23000000;background-color:transparent
 
 </body>
 
