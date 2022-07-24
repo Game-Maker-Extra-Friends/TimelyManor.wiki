@@ -1,9 +1,13 @@
 # Asset List
 ## Key
 (P) =This item is only in the past
+ 
 (F) = This item is only in the future
+ 
 (P/F) = This item is in both the past and the future
+ 
 * =  This item can be investigated, or contains a clue important to the story
+ 
 (TBD) = To be decided at a later date
 
 Asset | Asset Type | Time Period | Description
