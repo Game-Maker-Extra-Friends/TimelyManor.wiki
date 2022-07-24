@@ -96,7 +96,6 @@ Creepy Wall Painting | 2D | (F) | A strange mysterious painting Delilah created 
 
 Asset | Asset Type | Time Period | Description
 -- | -- | -- | --
-
 Walls | 2D | (P/F) | - Past: The walls are painted in a neutral colour along with a brown wooden trimming towards the bottom. Towards the end of the hallway between the family room and greenhouse, there is a locked panel with lock attached. <br /><br /> - Future: The walls have lost their saturation and with some area on the wall having the paint removed. Wet spots and mould have started to form along the edges of and corners of the wall. In the exact same spot at the end of the hallway between the family room and greenhouse, the once locked panel has been moved revealing a wooden box with a combination lock. Near the moved panel on the ground, the lock has been broken off. <br /><br />
 Floor | 2D | (P/F) | - Past: A fine red carpet, there can be some decorative details on there but that is optional <br /><br /> - Future: The carpet has lost its deep red colour and is now dull in colour, some parts of the carpet has been torn revealing the layers of foam and wood underneath. <br /><br />
 Ceiling | 2D | (F) | - Past: For the ceiling the colour should be complementary to the colour used for the wall. Keep the details simple as there are many turns in the hallway.  <br /><br /> - Future: Keep a consistent level of wear and tear as the walls and details such as wet spots and mould in the corners of the ceiling. <br /><br />
