@@ -59,6 +59,13 @@ Floor Tiles | 2D | (P/F) | - Square clay tiles.- Past: Tiles are clean, colours 
 Wall | 2D | (P/F) | - The two walls in the greenhouse will be brickwork. Draw in a way that can be tileable. - Past: Similar to the floor tiles, they should be vibrant with some bricks being dirtier than others.- Future: All of the bricks have lost their vibrant colours and are now darker. Have mould on the bricks.
   |   |   |<img src="https://user-images.githubusercontent.com/88585790/171341343-a310e62c-367f-4daf-a1fd-8e768e8e71b9.PNG" width="80%" height="80%">
 
+
+
+
+***
+
+
+
 ## Children's bedroom
 
 Asset | Asset Type | Time Period | Description
@@ -83,6 +90,18 @@ Creepy Wall Painting | 2D | (F) | A strange mysterious painting Delilah created 
 
 
 
+***
+
+# Hallway (WIP)
+
+Asset | Asset Type | Time Period | Description
+-- | -- | -- | --
+
+Walls | 2D | (P/F) | - Past: The walls are painted in a neutral colour along with a brown wooden trimming towards the bottom. Towards the end of the hallway between the family room and greenhouse, there is a locked panel with lock attached. <br /><br /> - Future: The walls have lost their saturation and with some area on the wall having the paint removed. Wet spots and mould have started to form along the edges of and corners of the wall. In the exact same spot at the end of the hallway between the family room and greenhouse, the once locked panel has been moved revealing a wooden box with a combination lock. Near the moved panel on the ground, the lock has been broken off. <br /><br />
+Floor | 2D | (P/F) | - Past: A fine red carpet, there can be some decorative details on there but that is optional <br /><br /> - Future: The carpet has lost its deep red colour and is now dull in colour, some parts of the carpet has been torn revealing the layers of foam and wood underneath. <br /><br />
+Ceiling | 2D | (F) | - Past: For the ceiling the colour should be complementary to the colour used for the wall. Keep the details simple as there are many turns in the hallway.  <br /><br /> - Future: Keep a consistent level of wear and tear as the walls and details such as wet spots and mould in the corners of the ceiling. <br /><br />
+
+Paintings | 2D | (P/F) | Refer to the diagram within the Puzzle Document for the placement of Paintings 1-5 and the angle that the eye would need to be looking at. <br /><br /> All 5 paintings in the hallway will be linked towards the puzzle, each will have a distinctly different art style, only having an eye motif that will be used to help guide the player towards the location of the next painting. <br /><br /> - Past: Paintings #2 and #4 will be placed within this time period. <br /><br /> - Future: Paintings #1, #3 and #5 will be placed within this time period. <br /><br />
 
 
 
