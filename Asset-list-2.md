@@ -22,7 +22,7 @@ Asset | Asset Type | Time Period | Description
 *Joey Diary Entry | 2D | (F) | - A torn piece of paper with Joey's observations during the party night. Text consists of messy scribbles.
 *Marked Floorboards | 2D | (P/F) | - A section of the floor besides the fireplace has been damaged.<br /><br />- Past: A few holes (from the fire poker) made in the floorboards.<br /><br />- Future: A large pitch black hole that replaces the many small holes. Besides the hole, lies a crumpled up note
 *Floorboards Note | 2D | (F) | - An opened scrap of paper with a private message hidden from Kabir to Christine. Text is scribbles.
-*Rug | 2D | (P) | - A nice basic rug that sits under the table in the room. Parts of the carpet have been clenched, indicating someone was grabbing it tightly.
+*Rug | 2D | (P) | - A nice basic rug that sits under the table in the room. Parts of the carpet have been clenched, indicating someone was grabbing it tightly. <br /><br /> 
 Floorboards | 2D | (P/F) | - Simple wooden floorboards, repeating across the room's floor.<br /><br />- Past: Ideal condition, perhaps slightly glossy.<br /><br />- Future: A few scratches or some such, more faded brown wood.
 Rubbish | 2D | (F) | - General signs of damage/debris across the room. Maybe shattered glass, beams of wood leaning against walls, or paper scabs.
 Couch | 3D | (P/F) | - Basic 3D Couch, requiring wraparound textures. <br /><br />- Past: Peak condition.<br /><br />- Future: more decayed, perhaps a visible sponge or something.
@@ -64,37 +64,36 @@ Wall | 2D | (P/F) | - The two walls in the greenhouse will be brickwork. Draw in
 Asset | Asset Type | Time Period | Description
 -- | -- | -- | --
 Beds | 3D | (P/F) | - A dark wooden bed frame, white mattress with a blanket and pillows. Each bed will be different to reflect Ben and Sam’s personalities and age. There should be a clear contrast between the two. (See Reference Photo)<br /><br />- Past: Both beds will be neatly made, having the blankets tucked in. <br />**Ben:** As Ben is the younger of the two, and is still relatively childish, so the design should reflect their taste. The blanket is a darker blue with a yellow star pattern throughout. The pillows will follow the same colour scheme of the blanket, being in a solid colour with no design on it.<br /> **Sam:** Sam is the older of the two; she is curious and is a lot more adventurous compared to other girls, so the designs of her bed should reflect that, with simpler design but still maintaining colour. The blanket will be primarily white with a check pattern, experiment with earth tones or pastels. The pillow can be plain white.<br /><br />- Future: The beds remain mostly the same, except the frame itself has lost any shine that it once had and will need to look worn and dusty. The blankets will also be gone, showing only the mattress which will have stains.
-*Bookshelf | 2D | (P/F) | - A simpler designed bookshelf compared to the Family Room, one without any of the gold accents.<br /><br /> - Past: The bookshelf won’t have the bottom compartment like the family room and will only have shelves from top to bottom for books. With some of the shelves missing books as they’ve fallen to the ground and the middle having space for the **3 Puzzle Books.**<br /><br />- Future: Have the same level of wear like the Family Room, one of the shelves will be holding some beer bottles while others books.<br /><br 
-Samantha’s Notebook | 2D | (P) | - A notebook that collects Samantha’s thoughts on the manor. Provides a couple clues to the player diegetically <br /><br 
-*Coat Rack | 2D | (F) Big wooden structure. Signs of damage at the top, left on the floor between the bedrooms. Used as a makeshift tool to destroy the walls between the bedrooms <br /><br 
-Rug | 2D | (P/F) | - Past: For the rugs, colours should reflect the room that it’s. As for design, reference photos have been provided to give an idea. <br /><br 
-- Future: One of the rugs is missing and the one that’s left will have its edges and corners frayed/torn off and some sections of the rug will have stains on it.  <br /><br 
+*Bookshelf | 2D | (P/F) | - A simpler designed bookshelf compared to the Family Room, one without any of the gold accents.<br /><br /> - Past: The bookshelf won’t have the bottom compartment like the family room and will only have shelves from top to bottom for books. With some of the shelves missing books as they’ve fallen to the ground and the middle having space for the **3 Puzzle Books.**<br /><br />- Future: Have the same level of wear like the Family Room, one of the shelves will be holding some beer bottles while others books.<br /><br />
+Samantha’s Notebook | 2D | (P) | - A notebook that collects Samantha’s thoughts on the manor. Provides a couple clues to the player diegetically <br /><br />
+*Coat Rack | 2D | (F) Big wooden structure. Signs of damage at the top, left on the floor between the bedrooms. Used as a makeshift tool to destroy the walls between the bedrooms <br /><br />
+Rug | 2D | (P/F) | - Past: For the rugs, colours should reflect the room that it’s. As for design, reference photos have been provided to give an idea.<br /><br />
+- Future: One of the rugs is missing and the one that’s left will have its edges and corners frayed/torn off and some sections of the rug will have stains on it. <br /><br />
 Window | 2D | (P/F) | - One small window for each room.
 - Past: Pristine, warm orange sunlight beaming through the windows.
-- Future: Shattered Glass. <br /><br 
+- Future: Shattered Glass. <br /><br />
 *Doors | 3D | (P/F) | - Past: The doors for both rooms can be a simple wooden white door, with each door having some kind of sign on the front to signify which room it belongs to e.g. Ben’s Room & Sam’s Room. There is a lock installed on the doorknob. Ben's room is unlocked, while Samantha’s room is locked.
 
-- Future: The paint on the door has long faded, there are various scratches and chips on the door. The writing on each of the signs on the door has also faded. Both doors are set to locked (but can be unlocked by the player, multiple variants) <br /><br 
-Floorboards | 2D | (P/F) | - These can be wooden floorboards like the Family Room.- Past: Pristine condition with no signs of damage unlike the Family Room.Ben: There will be an assortment of toys scattered on the floor near the toy chest. Sam: There will be an assortment of books scattered on the floor near the bookshelf.- Future: There will need to be scuff marks around where the bedside drawers used to be to indicate that they were moved carelessly. For Samatha’s side, one of the paintings will have fallen onto the floor. <br /><br 
-Wallpaper | 2D | (P/F) | - Past: As the family has recently moved into the manor, the wallpaper can be a neutral colour. If pressed for time, we can reuse wallpapers from elsewhere in the home. <br /><br 
+- Future: The paint on the door has long faded, there are various scratches and chips on the door. The writing on each of the signs on the door has also faded. Both doors are set to locked (but can be unlocked by the player, multiple variants) <br /><br />
+Floorboards | 2D | (P/F) | - These can be wooden floorboards like the Family Room.- Past: Pristine condition with no signs of damage unlike the Family Room.Ben: There will be an assortment of toys scattered on the floor near the toy chest. Sam: There will be an assortment of books scattered on the floor near the bookshelf.- Future: There will need to be scuff marks around where the bedside drawers used to be to indicate that they were moved carelessly. For Samatha’s side, one of the paintings will have fallen onto the floor. <br /><br />
+Wallpaper | 2D | (P/F) | - Past: As the family has recently moved into the manor, the wallpaper can be a neutral colour. If pressed for time, we can reuse wallpapers from elsewhere in the home. <br /><br />
 
-- Future: Similar to Family Room, fade the colours and add some holes in the wallpaper, showing the plaster behind. Add some mould to where the ceiling and floor meet the wall. On the left side in Ben’s room, have some graffiti written on the wall. <br /><br 
+- Future: Similar to Family Room, fade the colours and add some holes in the wallpaper, showing the plaster behind. Add some mould to where the ceiling and floor meet the wall. On the left side in Ben’s room, have some graffiti written on the wall. <br /><br />
 Ceiling | 2D | (P/F) | - Past: Keep a bright neutral colour for both rooms.
-- Future: Loss of brightness and saturation in the colour. <br /><br 
+- Future: Loss of brightness and saturation in the colour. <br /><br />
 Toy chest | 3D | - A wooden chest with animal drawings on it.  
 
 - Past: The wood will have a glossy light red oak and the drawings will appear vibrant enough that it stands out from the chest. . Bens Colouring book lies beside the chest.
 
-- Future: The chest will appear dull, most of the drawings have long faded, and there are scratch marks along the front and top. <br /><br 
-Benjamins colouring book | 2D | (P) | A childrens colouring book containing a few images that are poorly/aggressively coloured in. These drawings and writing on the side imply Benjamin is greatly uncomfortable with the move and the new house. <br /><br 
+- Future: The chest will appear dull, most of the drawings have long faded, and there are scratch marks along the front and top. <br /><br />
+Benjamins colouring book | 2D | (P) | A childrens colouring book containing a few images that are poorly/aggressively coloured in. These drawings and writing on the side imply Benjamin is greatly uncomfortable with the move and the new house. <br /><br />
 *Wardrobes | 2D | (P/F) | - Wardrobe doors that players could interact with.
 
 - Past: For both Ben & Sam, opening it will show a variety of clothes fitting the character. Ben wears more colourful “child like” clothing, whereas Samantha wears more mute (but still coloured) dresses. The details here can be kept to a minimum if we’re strapped for time.
-
-- Future: Opening Ben’s wardrobe in the future will reveal an empty wardrobe and a locked box on the shelf <br /><br 
-World map | 2D | (P) | - This will be located in Samantha’s room. <br /><br 
-Creepy Wall Painting | 2D | (F) | A strange mysterious painting Delilah created in the corner of Benjamins bedroom. <br /><br 
-*Destroyed Wall | 2D? 3D? | (F) | The shattered wall needs to look somewhat unique <img src="https://user-images.githubusercontent.com/88585790/171340776-117ccfb2-b30c-4d9b-8161-6e58290b26e0.png" width="60%" height="60%"> <img src="https://user-images.githubusercontent.com/88585790/171340967-9b04ecb6-1a06-4f0e-b080-9018205670f3.png" width="60%" height="60%"> <br /><br 
+- Future: Opening Ben’s wardrobe in the future will reveal an empty wardrobe and a locked box on the shelf <br /><br />
+World map | 2D | (P) | - This will be located in Samantha’s room. <br /><br />
+Creepy Wall Painting | 2D | (F) | A strange mysterious painting Delilah created in the corner of Benjamins bedroom. <br /><br />
+*Destroyed Wall | 2D? 3D? | (F) | The shattered wall needs to look somewhat unique <img src="https://user-images.githubusercontent.com/88585790/171340776-117ccfb2-b30c-4d9b-8161-6e58290b26e0.png" width="60%" height="60%"> <img src="https://user-images.githubusercontent.com/88585790/171340967-9b04ecb6-1a06-4f0e-b080-9018205670f3.png" width="60%" height="60%"> <br /><br />
 
 
 
