@@ -6,7 +6,7 @@
  
 (P/F) = This item is in both the past and the future
  
-* =  This item can be investigated, or contains a clue important to the story
+*   =  This item can be investigated, or contains a clue important to the story
  
 (TBD) = To be decided at a later date
 
