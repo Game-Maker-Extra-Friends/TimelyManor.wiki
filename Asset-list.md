@@ -11,7 +11,7 @@
 (TBD) = To be decided at a later date
 
 
-## Family room
+# Family room
 
 Asset | Asset Type | Time Period | Description
 -- | -- | -- | --
@@ -36,7 +36,7 @@ Lamp | 2D | (P/F) | - Ornate, sits on top of the table. 2D texture that follows 
 ***
 
 
-## Greenhouse
+# Greenhouse
 
 Asset | Asset Type | Time Period | Description
 -- | -- | -- | --
@@ -66,7 +66,7 @@ Wall | 2D | (P/F) | - The two walls in the greenhouse will be brickwork. Draw in
 
 
 
-## Children's bedroom
+# Children's bedroom
 
 Asset | Asset Type | Time Period | Description
 -- | -- | -- | --
