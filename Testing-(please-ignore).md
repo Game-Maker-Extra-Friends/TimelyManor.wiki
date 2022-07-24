@@ -28,6 +28,10 @@
 | zebra stripes | are neat      |    $1 |
 
 
+
+
+
+
 <enter>
 <enter>
 <enter>
