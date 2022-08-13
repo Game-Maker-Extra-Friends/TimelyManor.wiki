@@ -1,6 +1,6 @@
 [Home](https://github.com/Game-Maker-Extra-Friends/TimelyManor/wiki)
 
-## Artists - Bethany Stimpson, Jordan Kumar, Vivian Vu
+## Artists - Bethany Stimpson, Jordan Kumar, Vivian Vu, Jessica Sutherland, Zachary Martin
 
 Bethany, Jordan and Vivian will be working from design briefs and concept art to make the game’s 2D or 3D assets and all the visual elements required to put a game together, including characters, objects, textures, assets, environments, props etc. Bethany and Jordan will be working on textures, game level block out and design. Vivian as well as Jordan will be modelling any 3D game assets. 
 
