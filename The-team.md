@@ -28,7 +28,7 @@ Wil and Jason will be designing the game layout, creating gameplay, rules and th
  
  
  
-## Programmers - Ken Kanjanathamrongkul, Will Burns, Uthpala Harshani
+## Programmers - Ken Kanjanathamrongkul, Will Burns, Brian Burns
 
 Ken Kanjanathamrongkul, Will Burns, Uthpala Harshani
 Ken, Will and Uthpala will be  coding and writing the logics within the game and game mechanics to allow the player to make it relatable to normal life. They are trained in the basic languages of computer programming and specialise in areas of coding such as graphics, AI, sound, scripting, user interface, network, tools, porting, etc.
