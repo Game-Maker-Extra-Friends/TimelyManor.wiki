@@ -42,9 +42,9 @@ Ken, Will and Uthpala will be  coding and writing the logics within the game and
  
  
  
-## Producer - Vivian Vu
+## Producer - Jason Do
 
-Vivian will oversee the making of the game from beginning to end, promote and market the game as well as visualising whether the game is profitable or not. They also work with the designer, lead artist and lead programmer to work out characters and scenarios in a game. They will also manage the to-do list and do game documentation.
+Jason will oversee the making of the game from beginning to end, promote and market the game as well as visualising whether the game is profitable or not. They also work with the designer, lead artist and lead programmer to work out characters and scenarios in a game. They will also manage the to-do list and do game documentation.
 
 
 **Skills and experience**
