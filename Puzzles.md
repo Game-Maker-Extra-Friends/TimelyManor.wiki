@@ -26,10 +26,10 @@ When the player begins in the present, both bedroom doors are locked, preventing
 ![getting to sam room](https://user-images.githubusercontent.com/89680787/196562936-0ec0dcab-dfaf-4fb7-94b7-4e24f57443ff.png)
 
 ## Key to Secret Room: (Future) 
-** Puzzle #1: Safe**
-** Assets Involved:** 
+**Puzzle #1: Safe**
+**Assets Involved:** 
 Fireplace (Future), Book on Bookshelf (Future), Book on Bookshelf (Past), Key, Safe (Future), Red Leather Book
-** Description: **
+** Description:**
 Player searches Joey’s body in the main hall to find pages torn from the family room book, however they are too bloodstained to read. Interacting with the family room book in the future will reveal a bag of drugs amongst torn pages along with a sequence of arrows, indicating the location of the bricks from the centre. Whereas interacting with the book in the past will provide crucial information about the fireplace and that the bricks themselves are switches. When inputting the correct sequence of bricks opens a compartment with a key that the player can click on to place it in their inventory. Using the key, the player will be able to unlock a safe within the greenhouse, but only in the future as the safe itself is no longer obstructed. 
 
 **Puzzle #1.5: 1910s man**
@@ -50,10 +50,8 @@ Scorch
 Treat
 ![2 Treat](https://user-images.githubusercontent.com/89680787/196564227-28e86c18-ff7e-4734-8f6e-f7d744bda8c7.png)
 
-
 Aquatic
 ![3 Aquatic](https://user-images.githubusercontent.com/89680787/196564250-e2b6d819-1980-4eb2-a401-aedad7571096.png)
-
 
 Serenity
 ![4 Serenity V2](https://user-images.githubusercontent.com/89680787/196564273-dfd2e4f4-64ad-44b4-b02d-59f5fd9ead8e.png)
@@ -61,7 +59,6 @@ Serenity
 Heaven on Earth
 ![Heaven Painting version 02](https://user-images.githubusercontent.com/89680787/196564301-9e2cfa26-e93a-43ec-960b-be6fa64bd4ef.png)
 ![Creepy Delilah Paintings](https://user-images.githubusercontent.com/89680787/196564304-23f188ad-1cb2-4cd6-95bf-cdcc8f95dc0a.png)
-
 
 Password: Stash
 ![Picture3](https://user-images.githubusercontent.com/89680787/196563719-10901dd5-4d41-49e1-8169-f4ea386d556b.png)
