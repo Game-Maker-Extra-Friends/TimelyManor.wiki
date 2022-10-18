@@ -35,7 +35,7 @@ Player searches Joey’s body in the main hall to find pages torn from the famil
 **Puzzle #1.5: 1910s man**
 -	Players may realise that if they can input the fireplace code into the present cracked bricks, what's to stop them from doing the same in the past? If the player enters the same code in the past, they will open a compartment containing a clue from the 1910’s storyline
 
-** Puzzle #2: Paintings**
+**Puzzle #2: Paintings**
 
 **Rooms Involved:** Hallway, Ben’s Bedroom
 
