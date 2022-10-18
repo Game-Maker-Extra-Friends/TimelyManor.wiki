@@ -19,7 +19,8 @@ Where each of the books are meant to be placed (Discern code from diaries)
 Once the player has opened the secret room in the past, they will find it in pristine condition. It contains a code that informs the player how to open the East Wing passage in the future.
 
 **Working Backwards Endpoint: Opening the secret in Samantha's room**
-_Getting to Samantha’s room: _
+  
+_Getting to Samantha’s room:_
 When the player begins in the present, both bedroom doors are locked, preventing the player from accessing both the bedrooms. This forces the player to utilise their travel travel abilities to the past where they find that only Ben’s bedroom door is open and from there they are able to travel back to the future, appearing inside the locked room. Now that they are inside the future bedrooms, the player will be able to unlock both doors in the future along with travelling back from Samantha’s future bedroom, and appearing in Samantha’s bedroom in the past where they will unlock the final door which fully opens up all rooms in the West Wing. 
 
 ![getting to sam room](https://user-images.githubusercontent.com/89680787/196562936-0ec0dcab-dfaf-4fb7-94b7-4e24f57443ff.png)
