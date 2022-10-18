@@ -36,8 +36,11 @@ Player searches Joey’s body in the main hall to find pages torn from the famil
 -	Players may realise that if they can input the fireplace code into the present cracked bricks, what's to stop them from doing the same in the past? If the player enters the same code in the past, they will open a compartment containing a clue from the 1910’s storyline
 
 ** Puzzle #2: Paintings**
+
 **Rooms Involved:** Hallway, Ben’s Bedroom
+
 **Assets Involved:** Samantha’s Diary Entry, 5 Paintings, Blue Leather Book
+
 **Description:**
 Following a series of paintings in the hallway requires the player to switch in-between the Future and the Past. By discerning what the direction the eye motif found in each painting is looking at will indicate to the player the overall location of the next painting in the order. Each painting will have a title and by taking the first letter of each title, they can use it to input in a password to open a locked box containing another book located inside Ben’s wardrobe.
 
