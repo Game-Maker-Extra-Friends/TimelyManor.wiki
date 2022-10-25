@@ -54,7 +54,7 @@ Following a series of paintings in the hallway requires the player to switch in-
 
 # Painting Titles:
 Scorch
-
+ 
 <img src="https://user-images.githubusercontent.com/89680787/196564046-e5edf62b-d65a-445b-90b0-30cc6ffb079a.png" width="600" height="600">
 
 
@@ -76,6 +76,7 @@ Heaven on Earth
 <img src="https://user-images.githubusercontent.com/89680787/196564304-23f188ad-1cb2-4cd6-95bf-cdcc8f95dc0a.png" width="600" height="600">
 
 Password: Stash
+ 
 ![Picture3](https://user-images.githubusercontent.com/89680787/196563719-10901dd5-4d41-49e1-8169-f4ea386d556b.png)
 
 **Puzzle #2.5: Delilah’s Message**
