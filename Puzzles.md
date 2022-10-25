@@ -54,20 +54,26 @@ Following a series of paintings in the hallway requires the player to switch in-
 
 # Painting Titles:
 Scorch
-![1 Scorch V3](https://user-images.githubusercontent.com/89680787/196564046-e5edf62b-d65a-445b-90b0-30cc6ffb079a.png)
+
+<img src="https://user-images.githubusercontent.com/89680787/196564046-e5edf62b-d65a-445b-90b0-30cc6ffb079a.png" width="600" height="600">
+
 
 Treat
-![2 Treat](https://user-images.githubusercontent.com/89680787/196564227-28e86c18-ff7e-4734-8f6e-f7d744bda8c7.png)
-
+ 
+<img src="https://user-images.githubusercontent.com/89680787/196564227-28e86c18-ff7e-4734-8f6e-f7d744bda8c7.png" width="600" height="600">
+ 
 Aquatic
-![3 Aquatic](https://user-images.githubusercontent.com/89680787/196564250-e2b6d819-1980-4eb2-a401-aedad7571096.png)
-
+ 
+<img src="https://user-images.githubusercontent.com/89680787/196564250-e2b6d819-1980-4eb2-a401-aedad7571096.png" width="600" height="600">
+ 
 Serenity
-![4 Serenity V2](https://user-images.githubusercontent.com/89680787/196564273-dfd2e4f4-64ad-44b4-b02d-59f5fd9ead8e.png)
+ 
+<img src="https://user-images.githubusercontent.com/89680787/196564273-dfd2e4f4-64ad-44b4-b02d-59f5fd9ead8e.png" width="600" height="600">
 
 Heaven on Earth
-![Heaven Painting version 02](https://user-images.githubusercontent.com/89680787/196564301-9e2cfa26-e93a-43ec-960b-be6fa64bd4ef.png)
-![Creepy Delilah Paintings](https://user-images.githubusercontent.com/89680787/196564304-23f188ad-1cb2-4cd6-95bf-cdcc8f95dc0a.png)
+<img src="https://user-images.githubusercontent.com/89680787/196564301-9e2cfa26-e93a-43ec-960b-be6fa64bd4ef.png" width="600" height="600">
+ 
+<img src="https://user-images.githubusercontent.com/89680787/196564304-23f188ad-1cb2-4cd6-95bf-cdcc8f95dc0a.png" width="600" height="600">
 
 Password: Stash
 ![Picture3](https://user-images.githubusercontent.com/89680787/196563719-10901dd5-4d41-49e1-8169-f4ea386d556b.png)
@@ -99,12 +105,13 @@ The location of the hidden compartment will be towards the end of the hallway be
 Periwinkle: Blue/purple
 Daisy: orange
 Tulip: pink
+ 
 **Knowledge of Secret Room: (Past)**
 - Follow the series of diary entries and various notes from Samantha to learn more about the secret entrance.
-
+ 
 **Secret Room Demo Ending:**
 After acquiring all three books in the future, the player is required to interact with the bookcase in Samantha's room, placing the held books back onto the bookcase. Once this happens, the book case will move revealing a secret room in the manor.
-
-
+ 
+ 
 ![b fc](https://user-images.githubusercontent.com/89680787/196564599-ef9998ee-c749-49d4-ac76-905d7520653d.png)
 
