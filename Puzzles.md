@@ -26,9 +26,12 @@ When the player begins in the present, both bedroom doors are locked, preventing
 ![getting to sam room](https://user-images.githubusercontent.com/89680787/196562936-0ec0dcab-dfaf-4fb7-94b7-4e24f57443ff.png)
 
 ## Key to Secret Room: (Future) 
+
 **Puzzle #1: Safe**
+
 **Assets Involved:** 
-Fireplace (Future), Book on Bookshelf (Future), Book on Bookshelf (Past), Key, Safe (Future), Red Leather Book
+
+Fireplace (Future, Book on Bookshelf (Future), Book on Bookshelf (Past), Key, Safe (Future), Red Leather Book
 ** Description:**
 Player searches Joey’s body in the main hall to find pages torn from the family room book, however they are too bloodstained to read. Interacting with the family room book in the future will reveal a bag of drugs amongst torn pages along with a sequence of arrows, indicating the location of the bricks from the centre. Whereas interacting with the book in the past will provide crucial information about the fireplace and that the bricks themselves are switches. When inputting the correct sequence of bricks opens a compartment with a key that the player can click on to place it in their inventory. Using the key, the player will be able to unlock a safe within the greenhouse, but only in the future as the safe itself is no longer obstructed. 
  
@@ -38,11 +41,11 @@ Player searches Joey’s body in the main hall to find pages torn from the famil
  
  
 **Puzzle #2: Paintings**
-
+ 
 **Rooms Involved:** Hallway, Ben’s Bedroom
-
+ 
 **Assets Involved:** Samantha’s Diary Entry, 5 Paintings, Blue Leather Book
-
+ 
 **Description:**
 Following a series of paintings in the hallway requires the player to switch in-between the Future and the Past. By discerning what the direction the eye motif found in each painting is looking at will indicate to the player the overall location of the next painting in the order. Each painting will have a title and by taking the first letter of each title, they can use it to input in a password to open a locked box containing another book located inside Ben’s wardrobe.
 
