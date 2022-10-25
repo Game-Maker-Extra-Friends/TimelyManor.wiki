@@ -25,9 +25,9 @@ When the player begins in the present, both bedroom doors are locked, preventing
 
 ![getting to sam room](https://user-images.githubusercontent.com/89680787/196562936-0ec0dcab-dfaf-4fb7-94b7-4e24f57443ff.png)
 
-## Key to Secret Room: (Future) 
+# Key to Secret Room: (Future) 
 
-**Puzzle #1: Safe**
+# **Puzzle #1: Safe**
 
 **Assets Involved:** 
 
@@ -37,11 +37,11 @@ Fireplace (Future, Book on Bookshelf (Future), Book on Bookshelf (Past), Key, Sa
 Player searches Joey’s body in the main hall to find pages torn from the family room book, however they are too bloodstained to read. Interacting with the family room book in the future will reveal a bag of drugs amongst torn pages along with a sequence of arrows, indicating the location of the bricks from the centre. Whereas interacting with the book in the past will provide crucial information about the fireplace and that the bricks themselves are switches. When inputting the correct sequence of bricks opens a compartment with a key that the player can click on to place it in their inventory. Using the key, the player will be able to unlock a safe within the greenhouse, but only in the future as the safe itself is no longer obstructed. 
  
  
-**Puzzle #1.5: 1910s man**
+# **Puzzle #1.5: 1910s man**
 -	Players may realise that if they can input the fireplace code into the present cracked bricks, what's to stop them from doing the same in the past? If the player enters the same code in the past, they will open a compartment containing a clue from the 1910’s storyline
  
  
-**Puzzle #2: Paintings**
+# **Puzzle #2: Paintings**
  
 **Rooms Involved:** Hallway, Ben’s Bedroom
  
@@ -52,7 +52,7 @@ Following a series of paintings in the hallway requires the player to switch in-
 
 ![Picture2](https://user-images.githubusercontent.com/89680787/196563645-9140d084-e8d5-4334-9b4b-00796a59206b.png)
 
-## Painting Titles:
+# Painting Titles:
 Scorch
 ![1 Scorch V3](https://user-images.githubusercontent.com/89680787/196564046-e5edf62b-d65a-445b-90b0-30cc6ffb079a.png)
 
@@ -78,7 +78,7 @@ Incorporating it into the painting puzzle, the final 5th painting will have the 
 
 ![help](https://user-images.githubusercontent.com/89680787/196564465-394f4784-7727-4834-87b0-ddde4e08ca19.png)
 
-## Book #3: Flowers
+# Book #3: Flowers
 **Rooms Involved:** Hallway, Greenhouse
 **Assets Involved:** Flowers, Samantha’s Transcript
 **Description:**
@@ -91,12 +91,12 @@ The location of the hidden compartment will be towards the end of the hallway be
 ![a fc](https://user-images.githubusercontent.com/89680787/196564539-6bbfed25-5b88-4c7c-aefc-ef0b61f1ca6b.png)
 ![a fc 2](https://user-images.githubusercontent.com/89680787/196564552-38d22ea4-b990-49ff-b01a-7476fe6f5376.png)
 
-## Flower Combination Colour answer
+# Flower Combination Colour answer
 Periwinkle: Blue/purple
 Daisy: orange
 Tulip: pink
 **Knowledge of Secret Room: (Past)**
--	Follow the series of diary entries and various notes from Samantha to learn more about the secret entrance.
+- Follow the series of diary entries and various notes from Samantha to learn more about the secret entrance.
 
 **Secret Room Demo Ending:**
 After acquiring all three books in the future, the player is required to interact with the bookcase in Samantha's room, placing the held books back onto the bookcase. Once this happens, the book case will move revealing a secret room in the manor.
