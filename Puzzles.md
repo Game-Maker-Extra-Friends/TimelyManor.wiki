@@ -79,8 +79,12 @@ Incorporating it into the painting puzzle, the final 5th painting will have the 
 ![help](https://user-images.githubusercontent.com/89680787/196564465-394f4784-7727-4834-87b0-ddde4e08ca19.png)
 
 # Book #3: Flowers
-**Rooms Involved:** Hallway, Greenhouse
-**Assets Involved:** Flowers, Samantha’s Transcript
+**Rooms Involved:** 
+Hallway, Greenhouse
+ 
+**Assets Involved:** 
+Flowers, Samantha’s Transcript
+ 
 **Description:**
 Obtaining Samantha’s transcript at the entrance of the Greenhouse will recount her spying on her father, and how he would leave the Greenhouse to go hide something down the hallway. Following her recount in the past leads the player down the hallway to find a latch in the wall with a lock attached which they are unable to access. Upon travelling back to the Future will have the latch open with a chest inside. Interacting with the box, a combination lock showcases 3 flower types, each having 5 colours variations. To solve the lock, the player must travel back to the past and observe the flower bed, finding that there are three distinct flowers that match the silhouette seen on the lock. By memorising the colours of the flowers, players can then match it on the lock to complete the puzzle. 
 
