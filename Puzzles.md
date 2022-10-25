@@ -56,25 +56,35 @@ Following a series of paintings in the hallway requires the player to switch in-
 Scorch
  
 <img src="https://user-images.githubusercontent.com/89680787/196564046-e5edf62b-d65a-445b-90b0-30cc6ffb079a.png" width="600" height="600">
-
-
+ 
+  
+ 
 Treat
  
 <img src="https://user-images.githubusercontent.com/89680787/196564227-28e86c18-ff7e-4734-8f6e-f7d744bda8c7.png" width="600" height="600">
  
+  
+  
 Aquatic
  
 <img src="https://user-images.githubusercontent.com/89680787/196564250-e2b6d819-1980-4eb2-a401-aedad7571096.png" width="600" height="600">
  
+  
+  
 Serenity
  
 <img src="https://user-images.githubusercontent.com/89680787/196564273-dfd2e4f4-64ad-44b4-b02d-59f5fd9ead8e.png" width="600" height="600">
-
+ 
+  
+ 
 Heaven on Earth
+ 
 <img src="https://user-images.githubusercontent.com/89680787/196564301-9e2cfa26-e93a-43ec-960b-be6fa64bd4ef.png" width="600" height="600">
  
 <img src="https://user-images.githubusercontent.com/89680787/196564304-23f188ad-1cb2-4cd6-95bf-cdcc8f95dc0a.png" width="600" height="600">
-
+ 
+  
+ 
 Password: Stash
  
 ![Picture3](https://user-images.githubusercontent.com/89680787/196563719-10901dd5-4d41-49e1-8169-f4ea386d556b.png)
