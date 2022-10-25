@@ -32,7 +32,8 @@ When the player begins in the present, both bedroom doors are locked, preventing
 **Assets Involved:** 
 
 Fireplace (Future, Book on Bookshelf (Future), Book on Bookshelf (Past), Key, Safe (Future), Red Leather Book
-** Description:**
+ 
+**Description:**
 Player searches Joey’s body in the main hall to find pages torn from the family room book, however they are too bloodstained to read. Interacting with the family room book in the future will reveal a bag of drugs amongst torn pages along with a sequence of arrows, indicating the location of the bricks from the centre. Whereas interacting with the book in the past will provide crucial information about the fireplace and that the bricks themselves are switches. When inputting the correct sequence of bricks opens a compartment with a key that the player can click on to place it in their inventory. Using the key, the player will be able to unlock a safe within the greenhouse, but only in the future as the safe itself is no longer obstructed. 
  
  
