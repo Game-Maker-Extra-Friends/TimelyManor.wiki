@@ -1,6 +1,6 @@
 # Detective Clues:
 Every clue the player can find within Timely Manor, with their descriptions.
-
+<br /><br />
 Asset | Time Period | Clue name | Clue text
 -- | -- | -- | --
 Table | Past | Disrupted Game Board | “Game night. Four players were involved. Doesn’t look like they finished playing.”
@@ -25,10 +25,22 @@ Damaged Floorboards | Future | Large Hole in Floorboards | “A large hole in th
 Damaged Floorboards | Future | Torn Note | 
 “An exchange note message between Kabir and Christine. It's been scrunched up and torn, whoever read this probably wasn’t a fan.”
 
+# Greenhouse
 
-
-
-
+<br /><br />
+Asset | Time Period | Clue name | Clue text
+-- | -- | -- | --
+Flower Bed | Past | Small Flowers | “A wide array of beautiful flowers. A dedicated gardener at work.”
+Flower Bed | Past | Large Flowers | “These flowers are abnormally large compared to the others. Likely the jewel of this gardener’s collection.”
+Flower Bed | Future | Dead Flowers | “Dead plants, everywhere, left to rot after the previous owners left.”
+Flower Bed | Future | Joey’s Diary: Greenhouse
+“A diary entry from one of the missing teens. Recalls how they first found this abandoned manor.”
+Safe | Past | Loaded Gun | “A Brand new pistol, fully loaded. No serial number. Whoever lived here was distressed enough to acquire an illegal firearm.”
+Safe | Future | Damaged Safe | “Dents all around the sides, some aged, others quite recent. Teenagers likely attempted to break in. No getting in there without a key”
+Safe | Future | Red Leather Book | “A red leatherbound fantasy novel. No title. There's An engraving of a fire-breathing dragon on the front”
+Table | Past | Samantha’s Transcript | “A written transcript, written by an eavesdropping child. Their father seemed to be obsessed with the paintings, thanks to a series of strange notes that were left to him.”
+Table | Future |Joey’s Map | “These teens drew a map of the manor. Some rough renovation plans. They were planning on staying here for quite a while.”
+Table | Future | Brick |“Brick sitting on shattered glass. Guess this is how the teens broke in here.”
 
 
 
