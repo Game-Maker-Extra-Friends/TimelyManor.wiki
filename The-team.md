@@ -56,7 +56,7 @@ Jason will oversee the making of the game from beginning to end, promote and mar
  
  
  
-## Writers - Wil Bain, Jason Do 
+## Writers - Wil Bain, Jason Do, Jessica Sutherland 
 
 Wil and Jason will develop and describe the game narrative and plot, write the dialogue for a video game, and create characters, their backstory and character descriptions as well setting or adopting tone and character voices that support the game design goals.
  
