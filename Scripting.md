@@ -22,8 +22,7 @@ Fireplace | Future | Cracked Bricks | “These bricks seem to slide into place w
 Fireplace | Future | Hidden Key | “Opening the hidden compartment within the fireplace revealed a key to me. Someone went to great lengths to hide this.”
 Damaged Floorboards | Past | Damaged Floorboards | “Multiple small holes that pierce all the way through the floorboards. Whoever did this must’ve used a lot of force to create such deep holes.”
 Damaged Floorboards | Future | Large Hole in Floorboards | “A large hole in the floorboards in an otherwise undamaged floor. Likely structural damage that has only spread since the manor was abandoned”
-Damaged Floorboards | Future | Torn Note | 
-“An exchange note message between Kabir and Christine. It's been scrunched up and torn, whoever read this probably wasn’t a fan.”
+Damaged Floorboards | Future | Torn Note | “An exchange note message between Kabir and Christine. It's been scrunched up and torn, whoever read this probably wasn’t a fan.”
 
 # Greenhouse
 
