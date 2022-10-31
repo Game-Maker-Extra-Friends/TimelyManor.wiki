@@ -40,7 +40,7 @@ Safe | Future | Damaged Safe | “Dents all around the sides, some aged, others 
 Safe | Future | Red Leather Book | “A red leatherbound fantasy novel. No title. There's An engraving of a fire-breathing dragon on the front”
 Table | Past | Samantha’s Transcript | “A written transcript, written by an eavesdropping child. Their father seemed to be obsessed with the paintings, thanks to a series of strange notes that were left to him.”
 Table | Future |Joey’s Map | “These teens drew a map of the manor. Some rough renovation plans. They were planning on staying here for quite a while.”
-Table | Future | Brick |“Brick sitting on shattered glass. Guess this is how the teens broke in here.”
+Table | Future | Brick | “Brick sitting on shattered glass. Guess this is how the teens broke in here.”
 
 
 
