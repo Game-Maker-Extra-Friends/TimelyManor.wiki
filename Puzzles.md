@@ -57,25 +57,25 @@ Scorch
  
 <img src="https://user-images.githubusercontent.com/89680787/196564046-e5edf62b-d65a-445b-90b0-30cc6ffb079a.png" width="600" height="600">
  
-  
+<br /><br />  
  
 Treat
  
 <img src="https://user-images.githubusercontent.com/89680787/196564227-28e86c18-ff7e-4734-8f6e-f7d744bda8c7.png" width="600" height="600">
  
-  
+<br /><br />  
   
 Aquatic
  
 <img src="https://user-images.githubusercontent.com/89680787/196564250-e2b6d819-1980-4eb2-a401-aedad7571096.png" width="600" height="600">
  
-  
+<br /><br />  
   
 Serenity
  
 <img src="https://user-images.githubusercontent.com/89680787/196564273-dfd2e4f4-64ad-44b4-b02d-59f5fd9ead8e.png" width="600" height="600">
  
-  
+<br /><br />  
  
 Heaven on Earth
  
@@ -83,11 +83,16 @@ Heaven on Earth
  
 <img src="https://user-images.githubusercontent.com/89680787/196564304-23f188ad-1cb2-4cd6-95bf-cdcc8f95dc0a.png" width="600" height="600">
  
-  
+<br /><br />
+
+
+
  
 Password: Stash
  
 ![Picture3](https://user-images.githubusercontent.com/89680787/196563719-10901dd5-4d41-49e1-8169-f4ea386d556b.png)
+
+<br /><br />
 
 **Puzzle #2.5: Delilah’s Message**
 Incorporating it into the painting puzzle, the final 5th painting will have the title ‘Heaven on Earth’ be partially missing. In order to acquire the final letter for the lock. The player will need to stand at the correct position, which will be within Ben’s bedroom and lining up the wall next to the doorway with the painting will reveal the missing word. The word ‘Heaven’ itself will be broken apart with the beginning half of the letters inscribed on the walls while the rest will be hidden in the painting.  
