@@ -32,8 +32,7 @@ Asset | Time Period | Clue name | Clue text
 Flower Bed | Past | Small Flowers | “A wide array of beautiful flowers. A dedicated gardener at work.”
 Flower Bed | Past | Large Flowers | “These flowers are abnormally large compared to the others. Likely the jewel of this gardener’s collection.”
 Flower Bed | Future | Dead Flowers | “Dead plants, everywhere, left to rot after the previous owners left.”
-Flower Bed | Future | Joey’s Diary: Greenhouse
-“A diary entry from one of the missing teens. Recalls how they first found this abandoned manor.”
+Flower Bed | Future | Joey’s Diary: Greenhouse | “A diary entry from one of the missing teens. Recalls how they first found this abandoned manor.”
 Safe | Past | Loaded Gun | “A Brand new pistol, fully loaded. No serial number. Whoever lived here was distressed enough to acquire an illegal firearm.”
 Safe | Future | Damaged Safe | “Dents all around the sides, some aged, others quite recent. Teenagers likely attempted to break in. No getting in there without a key”
 Safe | Future | Red Leather Book | “A red leatherbound fantasy novel. No title. There's An engraving of a fire-breathing dragon on the front”
