@@ -41,4 +41,26 @@ Table | Future |Joey’s Map | “These teens drew a map of the manor. Some roug
 Table | Future | Brick | “Brick sitting on shattered glass. Guess this is how the teens broke in here.”
 
 
+# Bedrooms
 
+<br /><br />
+
+Asset | Time Period | Clue name | Clue text
+-- | -- | -- | --
+
+Bookshelf | Past | Novel Collection | “This bookshelf’s hosts a mighty collection of novels. Mostly complete, yet there's a gap on the middle shelf. Seems as though a few books have gone missing.”
+Bookshelf | Future | Joey’s Diary: Bedrooms | “A barely legible diary entry from one of the missing teens, likely written while drunk. Joey seems to be quite concerned for his friend, who has been behaving strangely all night.”
+Coat Rack | Future | Damaged Coat Rack | “Splintered wood at the tip implies a lot of blunt force. It's likely this coat rack was used to cave this wall in. Wreckless idiots.”
+Creepy Painting | Future | Hand Paintings | “Paintings on the wall, very recent. Phrases and symbols, repeated over and over. Whoever painted this seems quite disturbed”
+Samantha’s Wardrobe | Past | Samantha’s Clothing | “A variety of colourful dresses, with wear and tear along the trim. The owner was likely quite extroverted and adventurous.”
+Samantha’s Wardrobe | Past | Samantha’s Notebook | “A neatly organised notebook with the name Samantha engraved inside the cover. She seems obsessed with uncovering a hidden treasure within the manor, believing a strange series of books are some sort of key.”
+Samantha’s Wardrobe | Future | Abandoned Drinks | “Empty bottles and cans litter the shelves. A few are still full. Seems like the teens finished their party here.”
+Benjamin’s Wardrobe | Past | Benjamins Clothing | “Simple & small clothing. Minimal, disorganised. The wearer of these clothes was very young, and likely didn’t care about what they wore.”
+Benjamin’s Wardrobe | Future | Locked Box | “Ornate box with a complex lock on it. Good craftsmanship, very out of place in a child’s room.”
+Benjamin’s Wardrobe | Future | Yellow Leather Book | “A yellow leather bound fantasy novel with no title. There's an engraving of a dragon’s skull on the front”
+Ben’s colouring book | Past | The Colouring Book | “The crude and messy drawings of a child. They seemed quite upset, or perhaps scared, of moving house.”
+Ben’s colouring book | Past | House Drawing | “A nightmarish portrayal of the manor. Kid must’ve been upset about moving house, but to draw this? Scared, not sad.”
+Ben’s colouring book | Past | Eyes Drawing | “Kid doesn’t seem to like the paintings. Thinks they’re watching him. A very active imagination, or something else?.”
+Ben’s colouring book | Past | Missing Painting Drawing | “Kid seems to be drawing paintings that aren’t even here. Or maybe, haven’t been put up yet? But how?”
+
+<br /><br />
