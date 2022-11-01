@@ -22,9 +22,9 @@ Timely Manor is a mystery adventure game with a focus on exploration, environmen
 
 [Asset list](https://github.com/Game-Maker-Extra-Friends/TimelyManor/wiki/Asset-list)
 
-[Puzzle] (https://github.com/Game-Maker-Extra-Friends/TimelyManor/wiki/Puzzles)
+[Puzzle](https://github.com/Game-Maker-Extra-Friends/TimelyManor/wiki/Puzzles)
 
-[Scripting] (https://github.com/Game-Maker-Extra-Friends/TimelyManor/wiki/Scripting)
+[Scripting](https://github.com/Game-Maker-Extra-Friends/TimelyManor/wiki/Scripting)
 
 [UI mockups and designs](https://github.com/Game-Maker-Extra-Friends/TimelyManor/wiki/UI-mockups-and-designs)
 
