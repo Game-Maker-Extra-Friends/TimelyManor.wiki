@@ -24,9 +24,11 @@ Damaged Floorboards | Past | Damaged Floorboards | “Multiple small holes that 
 Damaged Floorboards | Future | Large Hole in Floorboards | “A large hole in the floorboards in an otherwise undamaged floor. Likely structural damage that has only spread since the manor was abandoned”
 Damaged Floorboards | Future | Torn Note | “An exchange note message between Kabir and Christine. It's been scrunched up and torn, whoever read this probably wasn’t a fan.”
 
+<br /><br />
+
+
 # Greenhouse
 
-<br /><br />
 Asset | Time Period | Clue name | Clue text
 -- | -- | -- | --
 Flower Bed | Past | Small Flowers | “A wide array of beautiful flowers. A dedicated gardener at work.”
@@ -40,14 +42,13 @@ Table | Past | Samantha’s Transcript | “A written transcript, written by an 
 Table | Future |Joey’s Map | “These teens drew a map of the manor. Some rough renovation plans. They were planning on staying here for quite a while.”
 Table | Future | Brick | “Brick sitting on shattered glass. Guess this is how the teens broke in here.”
 
+<br /><br />
 
 # Bedrooms
 
-<br /><br />
 
 Asset | Time Period | Clue name | Clue text
 -- | -- | -- | --
-
 Bookshelf | Past | Novel Collection | “This bookshelf’s hosts a mighty collection of novels. Mostly complete, yet there's a gap on the middle shelf. Seems as though a few books have gone missing.”
 Bookshelf | Future | Joey’s Diary: Bedrooms | “A barely legible diary entry from one of the missing teens, likely written while drunk. Joey seems to be quite concerned for his friend, who has been behaving strangely all night.”
 Coat Rack | Future | Damaged Coat Rack | “Splintered wood at the tip implies a lot of blunt force. It's likely this coat rack was used to cave this wall in. Wreckless idiots.”
