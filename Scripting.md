@@ -81,7 +81,6 @@ When a mystery is added to the collection, updated, or resolved, there is a UI p
 
 Mystery name | Resolved? | Description | In-game
 -- | -- | -- | --
-
 Time Travelling | Unresolved | The Detective attempts to figure out why they are time travelling
 **Triggers:** Activating Time Travel
 “It appears I’ve gone... backwards through time? How is this possible? By using this pocket watch, I’m able to jump from the current day back to the 1960’s, when this manor was once inhabited. What could be causing this, and why is it affecting me?” <br /><br /> **Updates:**
