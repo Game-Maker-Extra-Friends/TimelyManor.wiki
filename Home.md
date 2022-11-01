@@ -1,6 +1,6 @@
 
-![Timely Manor logo](https://user-images.githubusercontent.com/89680787/164882679-0dccc12e-0081-4a32-a47b-e7136f674f13.png)
- 
+![65DAB4FB-A621-45FA-B59C-45D8D9B95137](https://user-images.githubusercontent.com/89680787/199151556-f88044c8-cd1f-4ad7-a353-ad8ce7f9a964.png)
+
  
  
  
