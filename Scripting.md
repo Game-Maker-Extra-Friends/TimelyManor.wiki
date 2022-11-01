@@ -84,17 +84,10 @@ Mystery name | Resolved? | Description | In-game
 
 Time Travelling | Unresolved | The Detective attempts to figure out why they are time travelling
 **Triggers:** Activating Time Travel
-“It appears I’ve gone... backwards through time? How is this possible? By using this pocket watch, I’m able to jump from the current day back to the 1960’s, when this manor was once inhabited. What could be causing this, and why is it affecting me?”
-
-<br /><br />
-
-**Updates:**
+“It appears I’ve gone... backwards through time? How is this possible? By using this pocket watch, I’m able to jump from the current day back to the 1960’s, when this manor was once inhabited. What could be causing this, and why is it affecting me?” <br /><br /> **Updates:**
 -Upon acquiring 6 clues in the past “Exploring the past has given me more context about the manor
 -Benjamins Colouring Book
-“It’s possible I was not the only person to jump through time in the manor. Benjamin’s drawings mention paintings that weren’t acquired until a long time after he moved houses. Poor kid must’ve been terrified, judging by his drawings.”
-
-<br /><br />
-
+“It’s possible I was not the only person to jump through time in the manor. Benjamin’s drawings mention paintings that weren’t acquired until a long time after he moved houses. Poor kid must’ve been terrified, judging by his drawings.” <br /><br />
 **1910’s Note**
 “I found a note hidden in the fireplace that was addressed directly to me. The letter appeared to be decades, perhaps even a century old, and contained very threatening contents. How did this person know I would find their note? Am I in danger?”
 
