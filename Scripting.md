@@ -64,4 +64,13 @@ Ben’s colouring book | Past | House Drawing | “A nightmarish portrayal of th
 Ben’s colouring book | Past | Eyes Drawing | “Kid doesn’t seem to like the paintings. Thinks they’re watching him. A very active imagination, or something else?.”
 Ben’s colouring book | Past | Missing Painting Drawing | “Kid seems to be drawing paintings that aren’t even here. Or maybe, haven’t been put up yet? But how?”
 
+
 <br /><br />
+
+# Hallways
+Asset | Time Period | Clue name | Clue text
+-- | -- | -- | --
+Compartment | Future | Combination Lock |“A combination lock, using pictures of flowers instead of digits. Likely the owner relied on a memorable pattern”
+Compartment | Future | Blue Leather Book | “A blue leather bound fantasy novel with no title. There's an engraving of a spotted egg on the front”
+
+
