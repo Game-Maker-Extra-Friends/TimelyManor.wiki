@@ -99,8 +99,6 @@ The Secret Passage | Resolved | After finding mentions of a supposed hidden pass
 # Written Objects:
 Contains all written texts such as diary entries and books found in the Manor.
 
-<br /><br /> 
-
 ## Family room
 
 Item | Body text |
@@ -117,8 +115,6 @@ Joey Greenhouse Diary: | “I didn’t think Damon & Christine would EVER stop c
 Joey Map Annotations: |  “I didn’t think Damon & Christine would EVER stop complaining, but we found it yo! The twins and I hopped off school a lil early to go find this place. They thought I was crazy! Talkin bout some big creepy empty building I found in the manor. But once we found the place, their jaws hit the floor!  <br><br> I showed them my ‘improvised’ entrance, right through the shattered window. They’re running around the house now, I can hear them stomping through the hallways. We just waitin’ on Kabir and Delilah to bring the party stuff now. In the meantime, I’m sketching a nice map o’ the place. I got big plans for our new clubhouse here…”
 Joey Map Annotations: | One of the teenagers has drawn a map of the manor, labelling each room with a new purpose. <br><br>The Bedrooms have been renamed to “The Bar”. Joey plans on removing the wall between the bedrooms to create one giant room where they keep all their drinks <br><br>The Greenhouse has been renamed to the “Front Gate”. Chrstine thinks they should make the hole in the window bigger and clear the broken glass, if they are going to continue using it as an entrance. <br><br>The Family Room has been renamed to “The Party Pad.” Kabir wants to buy a portable generator, to set up lights and speakers.
 Samantha’s transcript: | A conversation has been hastily written onto the piece of paper. The writer was eavesdropping on their parents.<br><br> Mum: For goodness sake Patrick! Have you gone insane? What are we supposed to tell the kids now? Not after what we heard last night.<br><br> Dad: It’s better that they don’t know! I’ll figure something out. There has to be a clue within these letters from the previous tenant. Look at this one, “The five paintings and letters will reveal the truth”. The letters keep mentioning five, and yet there are only two that I can see. How does this all connect? <br><br> Mum: Stop wasting your time on these crazy ramblings and focus on your family!<br><br> (The conversation ended there, Mum left the room and went upstairs while Dad just stayed reading the letters.)
-
-<br><br> 
 
 ## Bedrooms
 Item | Body text |
